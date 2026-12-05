@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:kindle-docs:cat-gitops-ci-cd</id>
+  <title>GitOps &amp; CI/CD</title>
+  <updated>2026-12-05T10:39:41Z</updated>
+  <author><name>kindle-docs</name></author>
+  <link rel="self" href="https://amid68.github.io/kindle-docs/cat-gitops-ci-cd.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://amid68.github.io/kindle-docs/catalog.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <title>Argo CD</title>
+    <id>urn:kindle-docs:argocd</id>
+    <updated>2026-12-03T00:25:54Z</updated>
+    <author><name>Argo CD project</name></author>
+    <dc:language>en</dc:language>
+    <summary>Built 2026-12-03 from https://argo-cd.readthedocs.io/en/stable/ (400 pages, 4896 KB).</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://amid68.github.io/kindle-docs/books/argocd.epub?v=efad6a9ee8" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://amid68.github.io/kindle-docs/covers/argocd.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://amid68.github.io/kindle-docs/covers/argocd.jpg" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Argo Workflows</title>
+    <id>urn:kindle-docs:argo-workflows</id>
+    <updated>2026-12-05T10:39:41Z</updated>
+    <author><name>Argo Workflows project</name></author>
+    <dc:language>en</dc:language>
+    <summary>Built 2026-12-05 from https://argo-workflows.readthedocs.io/en/latest/ (217 pages, 1562 KB).</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://amid68.github.io/kindle-docs/books/argo-workflows.epub?v=65fcc94981" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://amid68.github.io/kindle-docs/covers/argo-workflows.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://amid68.github.io/kindle-docs/covers/argo-workflows.jpg" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Argo Rollouts</title>
+    <id>urn:kindle-docs:argo-rollouts</id>
+    <updated>2026-11-11T09:21:55Z</updated>
+    <author><name>Argo Rollouts project</name></author>
+    <dc:language>en</dc:language>
+    <summary>Built 2026-11-11 from https://argo-rollouts.readthedocs.io/en/stable/ (121 pages, 1981 KB).</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://amid68.github.io/kindle-docs/books/argo-rollouts.epub?v=c8fa24ec10" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://amid68.github.io/kindle-docs/covers/argo-rollouts.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://amid68.github.io/kindle-docs/covers/argo-rollouts.jpg" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Flux</title>
+    <id>urn:kindle-docs:flux</id>
+    <updated>2026-11-29T10:20:00Z</updated>
+    <author><name>Flux project</name></author>
+    <dc:language>en</dc:language>
+    <summary>Built 2026-11-29 from https://fluxcd.io/flux/ (338 pages, 2559 KB).</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://amid68.github.io/kindle-docs/books/flux.epub?v=2a2235f566" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://amid68.github.io/kindle-docs/covers/flux.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://amid68.github.io/kindle-docs/covers/flux.jpg" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>Tekton</title>
+    <id>urn:kindle-docs:tekton</id>
+    <updated>2026-11-30T11:32:12Z</updated>
+    <author><name>Tekton project</name></author>
+    <dc:language>en</dc:language>
+    <summary>Built 2026-11-30 from https://tekton.dev/docs/ (150 pages, 1134 KB).</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://amid68.github.io/kindle-docs/books/tekton.epub?v=6175ff96db" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://amid68.github.io/kindle-docs/covers/tekton.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://amid68.github.io/kindle-docs/covers/tekton.jpg" type="image/jpeg"/>
+  </entry>
+  <entry>
+    <title>GitHub Actions</title>
+    <id>urn:kindle-docs:github-actions</id>
+    <updated>2026-12-05T10:39:41Z</updated>
+    <author><name>GitHub Actions project</name></author>
+    <dc:language>en</dc:language>
+    <summary>Built 2026-12-05 from https://docs.github.com/en/actions (208 pages, 1995 KB).</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://amid68.github.io/kindle-docs/books/github-actions.epub?v=7b03eb4003" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://amid68.github.io/kindle-docs/covers/github-actions.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://amid68.github.io/kindle-docs/covers/github-actions.jpg" type="image/jpeg"/>
+  </entry>
+</feed>
